@@ -4443,5 +4443,15 @@ void main() {
       <span>WEBSITE DESIGN &amp; DEVELOPMENT <i>·</i> UAE &amp; REMOTE</span>
       <a href="index.html">Back to Ibrar Khan’s portfolio ↗</a>
     </footer>
+	    <script>
+    document.getElementById('seePackages')?.addEventListener('click', function (event) {
+      const packages = document.getElementById('packages');
+      if (!packages) return;
+
+      event.preventDefault();
+      history.replaceState(null, '', '#packages');
+      packages.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  </script>
   </body>
 </html>

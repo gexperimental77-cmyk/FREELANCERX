@@ -4265,7 +4265,7 @@ void main() {
           <h1>Your business<br />deserves a <em>better website.</em></h1>
           <p class="hero-lead">Clean, mobile-friendly websites that help customers understand what you offer—and make it easy to call, message or enquire.</p>
           <div class="hero-actions">
-            <a class="button button-dark" href="#packages">See website packages <span aria-hidden="true">↓</span></a>
+           <a class="button button-dark" href="#packages" id="seePackages">See website packages <span aria-hidden="true">↓</span></a>
             <a class="button button-plain" href="#inquiry">Tell us what you need <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-promises">
@@ -4443,5 +4443,15 @@ void main() {
       <span>WEBSITE DESIGN &amp; DEVELOPMENT <i>·</i> UAE &amp; REMOTE</span>
       <a href="index.html">Back to Ibrar Khan’s portfolio ↗</a>
     </footer>
+	  <script>
+  document.getElementById('seePackages')?.addEventListener('click', function (event) {
+    const packages = document.getElementById('packages');
+    if (!packages) return;
+
+    event.preventDefault();
+    history.replaceState(null, '', '#packages');
+    packages.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+</script>
   </body>
 </html>
